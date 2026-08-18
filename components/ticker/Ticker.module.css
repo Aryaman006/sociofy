@@ -1,0 +1,17 @@
+.wrap {
+  background: var(--bg-forest-deep); border-bottom: 1px solid var(--border-dark);
+  padding: 24px 0; color: var(--text-on-dark); overflow: hidden;
+}
+.track {
+  display: flex; align-items: center; gap: 48px;
+  width: max-content;
+  animation: ticker 26s linear infinite;
+}
+.track:hover { animation-play-state: paused; }
+.item {
+  display: flex; align-items: center; gap: 14px;
+  white-space: nowrap; color: var(--text-on-dark-muted); font-size: 13px;
+  font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-light); flex-shrink: 0; }
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }

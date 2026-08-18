@@ -1,0 +1,188 @@
+.section {
+  background: var(--bg-cream);
+  padding: 120px 0;
+}
+.header {
+  margin-bottom: 80px;
+}
+.title {
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+.subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 580px;
+}
+
+/* Suite Cards */
+.suiteCard {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 64px 56px;
+  margin-bottom: 80px;
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), border-color 0.3s;
+}
+.suiteCard:hover {
+  border-color: var(--green-accent);
+  box-shadow: 0 20px 60px rgba(11, 61, 46, 0.08);
+}
+
+.suiteHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logoContainer {
+  height: 64px;
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-cream);
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+}
+
+.suiteLogo {
+  max-height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.suiteName {
+  font-family: var(--font-serif);
+  font-size: 38px;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.suiteTagline {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--green-accent);
+  margin-top: 4px;
+}
+
+.suiteDescription {
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-width: 520px;
+}
+
+/* Multi-device Composition Playoga */
+.playogaComposition {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+  background: var(--bg-surface);
+  padding: 44px;
+  border-radius: 6px;
+  margin-bottom: 40px;
+}
+
+.playogaLeftStack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.playogaRightStack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Multi-device Composition D360 */
+.d360Composition {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+  background: var(--bg-surface);
+  padding: 44px;
+  border-radius: 6px;
+  margin-bottom: 40px;
+}
+
+.d360Phones {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.compLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 8px;
+  text-align: center;
+}
+
+.productBadges {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.badge {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  background: var(--bg-cream);
+  border: 1px solid var(--border-light);
+  border-radius: 3px;
+  color: var(--text-primary);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ctaLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--green-accent);
+  transition: gap 0.25s, color 0.25s;
+}
+.suiteCard:hover .ctaLink {
+  gap: 14px;
+  color: var(--green-light);
+}
+
+@media (max-width: 960px) {
+  .suiteCard { padding: 36px 24px; }
+  .suiteHeader { flex-direction: column; gap: 20px; }
+  .playogaComposition, .d360Composition { grid-template-columns: 1fr; padding: 24px; }
+  .d360Phones { flex-direction: column; align-items: center; }
+}

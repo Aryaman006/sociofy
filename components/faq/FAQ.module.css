@@ -1,0 +1,25 @@
+.section { background: var(--bg-surface); }
+.grid { display: grid; grid-template-columns: 4.5fr 7.5fr; gap: 80px; }
+.sideH2 { margin-top: 12px; margin-bottom: 20px; }
+.sideDesc { font-size: 15px; line-height: 1.65; color: var(--text-muted); }
+.list { display: flex; flex-direction: column; border-top: 1px solid var(--border-light); }
+.item { border-bottom: 1px solid var(--border-light); }
+.q {
+  width: 100%; display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; padding: 24px 0; font-size: 16px; font-weight: 600; color: var(--text-primary);
+  text-align: left; transition: color 0.2s;
+}
+.q:hover { color: var(--green-accent); }
+.icon {
+  width: 24px; height: 24px; border: 1px solid var(--border-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px; color: var(--text-muted); flex-shrink: 0;
+  transition: all 0.3s var(--ease-out); border-radius: 50%;
+}
+.iconOpen { transform: rotate(45deg); background: var(--green-accent); border-color: var(--green-accent); color: #ffffff; }
+.answer {
+  overflow: hidden; font-size: 15px; line-height: 1.72; color: var(--text-muted);
+  max-height: 0; transition: max-height 0.4s var(--ease-out), padding 0.3s;
+}
+.answerOpen { max-height: 300px; padding-bottom: 24px; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; gap: 40px; } }

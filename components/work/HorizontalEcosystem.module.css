@@ -1,0 +1,24 @@
+.wrapper {
+  padding: 80px 0;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  overflow-x: auto;
+}
+.header { margin-bottom: 40px; }
+.track {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+  padding-bottom: 20px;
+}
+.item {
+  width: 420px;
+  flex-shrink: 0;
+}
+.itemTitle {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  color: var(--text-primary);
+  margin-top: 12px;
+}

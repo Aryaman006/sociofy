@@ -1,0 +1,33 @@
+.section {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  padding: 110px 0;
+}
+.header { margin-bottom: 56px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.25s, border-color 0.25s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--green-accent);
+}
+.problem {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--text-primary);
+}
+.solution {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

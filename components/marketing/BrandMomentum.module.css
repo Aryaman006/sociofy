@@ -1,0 +1,66 @@
+.section {
+  background: var(--bg-dark);
+  color: var(--text-on-dark);
+  padding: 120px 0;
+  position: relative;
+  overflow: hidden;
+}
+.bgGlow {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(30, 142, 99, 0.18) 0%, transparent 68%);
+  pointer-events: none;
+}
+.head { text-align: center; margin-bottom: 72px; position: relative; z-index: 2; }
+.h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 5.5vw, 76px);
+  color: var(--text-on-dark);
+  letter-spacing: -0.026em;
+  line-height: 1.05;
+  margin-top: 14px;
+}
+.h2 em { color: var(--green-light); font-style: italic; font-weight: 400; }
+
+.flowGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  position: relative;
+  z-index: 2;
+}
+.flowStep {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 32px 20px;
+  border-radius: 6px;
+  text-align: center;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.flowStep:hover {
+  border-color: var(--green-light);
+}
+.stepNum {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--green-light);
+  margin-bottom: 12px;
+  display: block;
+}
+.stepTitle {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--text-on-dark);
+  margin-bottom: 8px;
+}
+.stepDesc {
+  font-size: 12.5px;
+  color: var(--text-on-dark-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .flowGrid { grid-template-columns: 1fr; }
+}
